@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>babu bas babu</title>
+        <style>
+            body{
+                background-color: rgb(51, 51, 51);
+                justify-content: center;
+                align-items: center;
+                display: flex;
+                margin: 0;
+                height: 100vh;
+            }
+
+            .text{
+                background-color: black;
+                color: aliceblue;
+                padding: 15vh 20vh;
+                border-radius: 16px;
+                box-shadow: 0 0 15px;
+            }
+
+            button{
+                background-color: rgb(131, 131, 131);
+                border-radius: 15px;
+                padding: 15px 20px;
+                box-shadow: 0 0 15px;
+                 transition: transform 0.3s ease, padding 0.3s ease;
+            }
+
+            button:hover{
+                transform: scaleX(1,1);
+                background-color: rgb(146, 146, 146);
+            }
+            button:active{
+                transform: scaleX(1,3);
+                background-color: rgb(55, 55, 55);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="text">
+            <h1>Babu suna bas hele bi</h1>
+        
+            <button id="muzik" onclick="Bas()">Muzik va</button>
+        </div>
+
+        <script>
+            const muzik= document.getElementById("muzik");
+            muzik.addEventListener("click", function(){
+                window.location.href= "https://www.youtube.com/watch?v=jiRzQoFcIIA&list=RDjiRzQoFcIIA&start_radio=1";
+            })
+        </script>
+    </body>
+</html>
